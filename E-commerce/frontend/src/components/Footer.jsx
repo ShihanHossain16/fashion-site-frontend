@@ -1,0 +1,77 @@
+import React from "react";
+import instaImg1 from "../assets/instagram-1.jpg";
+import instaImg2 from "../assets/instagram-2.jpg";
+import instaImg3 from "../assets/instagram-3.jpg";
+import instaImg4 from "../assets/instagram-4.jpg";
+import instaImg5 from "../assets/instagram-5.jpg";
+import instaImg6 from "../assets/instagram-6.jpg";
+
+const Footer = () => {
+  return (
+    <>
+      <footer className="section__container footer__container">
+        <div className="footer__col">
+          <h4>CONTACT INFO</h4>
+          <p>
+            <span>
+              <i className="ri-map-pin-2-fil"></i>
+            </span>
+            123, London Bridge Street, London
+          </p>
+          <p>
+            <span>
+              <i className="ri-mail-fill"></i>
+            </span>
+            support@lebaba.com
+          </p>
+          <p>
+            <span>
+              <i className="ri-phone-fill"></i>
+            </span>
+            (+44) 123 456 789
+          </p>
+        </div>
+
+        {/* col 2  */}
+        <div className="footer__col">
+          <h4>COMPANY</h4>
+          <a href="/">Home</a>
+          <a href="/">About</a>
+          <a href="/">work with us</a>
+          <a href="/">Our Blogs</a>
+          <a href="/">Terms & Condition</a>
+        </div>
+
+        {/* col 3  */}
+        <div className="footer__col">
+          <h4>USEFUL LINK</h4>
+          <a href="/">Help</a>
+          <a href="/">Track Your order</a>
+          <a href="/">Men</a>
+          <a href="/">Women</a>
+          <a href="/">Dresses</a>
+        </div>
+
+        {/* col 4  */}
+
+        <div className="footer__col">
+          <h4>INSTAGRAM</h4>
+          <div className="instagram__grid">
+            <img src={instaImg1} alt="" />
+            <img src={instaImg2} alt="" />
+            <img src={instaImg3} alt="" />
+            <img src={instaImg4} alt="" />
+            <img src={instaImg5} alt="" />
+            <img src={instaImg6} alt="" />
+          </div>
+        </div>
+      </footer>
+
+      <div className="footer__bar">
+        Copyright @ 2025 web design Lebaba . All rights reserved.
+      </div>
+    </>
+  );
+};
+
+export default Footer;
